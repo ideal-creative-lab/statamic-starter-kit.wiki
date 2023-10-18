@@ -31,4 +31,4 @@ If you choose to install LiveWire, the command will:
 
 **Adding a Live Preview**
 
-If you select 'y' to add a live preview, the command will append the contents of a live preview stub to the layout.antlers.html file in your project's resources/views directory.
+If you select 'y' to add a live preview, the command will append the contents of a live preview stub to the layout.antlers.html file in your project.
