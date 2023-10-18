@@ -4,6 +4,9 @@ The `set-storage:db` command is a Laravel Artisan command created to configure s
 Use the following Artisan command to start:
 `php artisan set-storage:db`
 
+> [!IMPORTANT]
+> Before running the command, make sure you have configured your database settings!
+
 ## Description
 
 This command allows you to configure database storage settings for your Laravel project, providing the flexibility to choose what data is stored in the database.
